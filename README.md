@@ -1,2 +1,0 @@
-# ImmoLedger
-Datenschutzerklärung ImmoLedger
